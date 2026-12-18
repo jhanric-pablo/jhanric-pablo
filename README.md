@@ -1,27 +1,61 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Jhanric Pablo" src="./assets/header-light.svg" width="100%" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.svg" />
+    <img alt="jhanric pablo — making things for the web, usually with music on." src="./assets/cover-light.svg" width="100%" />
+  </picture>
+</p>
 
-I build things for the web. Currently wrapping up my capstone project and rebuilding my personal site.
+<p align="center">
+  <a href="https://github.com/jhanric-pablo/Kawayan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-kawayan-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-kawayan-light.svg" />
+      <img alt="01 · Kawayan — team capstone. Taglish social content engine for Philippine MSMEs (React 19, TypeScript, Vite, Express, Supabase)." src="./assets/work-kawayan-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-## Work
+<p align="center">
+  <a href="https://github.com/jhanric-pablo/fictional-octo-carnival">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-stray-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-stray-light.svg" />
+      <img alt="02 · Smart Stray System — coursework fork. Rescue dispatch and incident map for Parañaque City (React, Vite, Leaflet, Python, Flask, SQLite)." src="./assets/work-stray-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-**[Kawayan](https://github.com/jhanric-pablo/Kawayan)** · team capstone<br />
-Plans, writes, and schedules Taglish Facebook and Instagram posts for Philippine MSMEs. Includes brand onboarding, a content calendar, PayMongo test-mode billing, and a support and admin console. Also at [Golgrax/Kawayan](https://github.com/Golgrax/Kawayan).<br />
-<sub>TypeScript · React 19 · Vite · Tailwind CSS · Express · Supabase · Socket.IO</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/liner-notes-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/liner-notes-light.svg" />
+    <img alt="Side B Liner Notes — Daily: TypeScript, React, Next.js, Vite, Tailwind. Server: Node.js, Express, Python, Flask, Supabase, SQLite. Also: Vue, Rust, C++, HTML/CSS, WordPress, Xcode. Also contributing to Golgrax/Kawayan." src="./assets/liner-notes-light.svg" width="100%" />
+  </picture>
+</p>
 
-**[Smart Stray System](https://github.com/jhanric-pablo/fictional-octo-carnival)** · coursework fork<br />
-Incident reporting and dispatch platform for stray animal rescue operations in Parañaque City, with citizen and staff portals and a live Leaflet map.<br />
-<sub>React · Vite · Tailwind CSS · Leaflet · Python · Flask · SQLite</sub>
+<p align="center">
+  <a href="https://jhanricp.me">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-site-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-site-light.svg" />
+      <img alt="jhanricp.me" src="./assets/link-site-light.svg" width="32.4%" />
+    </picture>
+  </a>&nbsp;<a href="https://www.instagram.com/jhanricp/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-ig-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-ig-light.svg" />
+      <img alt="Instagram @jhanricp" src="./assets/link-ig-light.svg" width="32.4%" />
+    </picture>
+  </a>&nbsp;<a href="https://open.spotify.com/user/31u4gn2tafxrizo67brnc27nogfy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-spotify-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-spotify-light.svg" />
+      <img alt="Spotify" src="./assets/link-spotify-light.svg" width="32.4%" />
+    </picture>
+  </a>
+</p>
 
-## Stack
-
-- **Daily:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS
-- **Backend & data:** Node.js, Express, Python, Flask, Supabase, SQLite
-- **Also worked with:** Vue, Rust, C++, HTML/CSS, WordPress, Xcode
-
-## Elsewhere
-
-[jhanricp.me](https://jhanricp.me) · [Instagram](https://www.instagram.com/jhanricp/) · [Spotify](https://open.spotify.com/user/31u4gn2tafxrizo67brnc27nogfy)
+<p align="right">
+  <sub>Kawayan is a team project, also at <a href="https://github.com/Golgrax/Kawayan">Golgrax/Kawayan</a></sub>
+</p>

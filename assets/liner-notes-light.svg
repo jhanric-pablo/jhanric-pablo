@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-label="Side B Liner Notes — Daily: TypeScript, React, Next.js, Vite, Tailwind. Server: Node.js, Express, Python, Flask, Supabase, SQLite. Also: Vue, Rust, C++, HTML/CSS, WordPress, Xcode.">
+  <rect x="0" y="0" width="880" height="232" rx="4" fill="#f5f0e6" />
+  <rect x="0.5" y="0.5" width="879" height="231" rx="4" fill="none" stroke="#cec5b5" stroke-width="1" />
+
+  <text x="34" y="34" fill="#cf201d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">SIDE B</text>
+  <text x="90" y="34" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8">·  LINER NOTES &amp; CREDITS</text>
+  <text x="846" y="34" text-anchor="end" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">EST. PH</text>
+  <line x1="34" y1="48" x2="846" y2="48" stroke="#cec5b5" stroke-width="1" />
+
+  <line x1="494" y1="62" x2="494" y2="154" stroke="#ddd6c8" stroke-width="1" />
+
+  <text x="34" y="76" fill="#161513" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">instruments &amp; tools</text>
+
+  <text x="34" y="104" fill="#cf201d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">DAILY</text>
+  <text x="108" y="104" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">TypeScript · React · Next.js · Vite · Tailwind</text>
+
+  <text x="34" y="128" fill="#cf201d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">SERVER</text>
+  <text x="108" y="128" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Node.js · Express · Python · Flask · Supabase · SQLite</text>
+
+  <text x="34" y="152" fill="#cf201d" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">ALSO</text>
+  <text x="108" y="152" fill="#645d53" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5">Vue · Rust · C++ · HTML/CSS · WordPress · Xcode</text>
+
+  <text x="522" y="76" fill="#161513" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">currently in rotation</text>
+
+  <text x="522" y="104" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">01</text>
+  <text x="550" y="104" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5">Wrapping up the Kawayan capstone</text>
+
+  <text x="522" y="128" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">02</text>
+  <text x="550" y="128" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5">Rebuilding jhanricp.me from scratch</text>
+
+  <text x="522" y="152" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10">03</text>
+  <text x="550" y="152" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5">Too much music on Spotify</text>
+
+  <line x1="34" y1="168" x2="846" y2="168" stroke="#cec5b5" stroke-width="1" />
+  <text x="34" y="191" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4">STEREO  ·  DARK &amp; LIGHT  ·  PHILIPPINES</text>
+  <text x="34" y="207" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" opacity="0.72">TYPE, CODE &amp; TOO MANY PLAYLISTS</text>
+  <rect x="750.2" y="176" width="3.3" height="24" fill="#161513" opacity="0.78" />
+  <rect x="757.5" y="176" width="4.9" height="24" fill="#161513" opacity="0.78" />
+  <rect x="766.4" y="176" width="1.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="773.6" y="176" width="6.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="784.2" y="176" width="3.3" height="24" fill="#161513" opacity="0.78" />
+  <rect x="791.4" y="176" width="1.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="800.3" y="176" width="1.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="807.6" y="176" width="1.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="813.2" y="176" width="3.3" height="24" fill="#161513" opacity="0.78" />
+  <rect x="823.7" y="176" width="1.6" height="24" fill="#161513" opacity="0.78" />
+  <rect x="829.3" y="176" width="3.3" height="24" fill="#161513" opacity="0.78" />
+  <rect x="836.6" y="176" width="4.9" height="24" fill="#161513" opacity="0.78" />
+  <text x="846" y="212" text-anchor="end" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.6">JP—2026—01</text>
+</svg>
