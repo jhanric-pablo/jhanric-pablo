@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 92" width="840" height="92" role="img" aria-label="Jhanric Pablo">
+  <text
+    x="0"
+    y="54"
+    fill="#e6edf3"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="38"
+    font-weight="700"
+    letter-spacing="-1.1"
+  >Jhanric Pablo<tspan fill="#ef4444">.</tspan></text>
+  <text
+    x="840"
+    y="54"
+    text-anchor="end"
+    fill="#848d97"
+    font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
+    font-size="11.5"
+    font-weight="500"
+    letter-spacing="1.6"
+  >PHILIPPINES</text>
+  <rect x="0" y="78" width="840" height="1" fill="#30363d" />
+  <rect x="0" y="77.5" width="44" height="2" fill="#ef4444" />
+</svg>
