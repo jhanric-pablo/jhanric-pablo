@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 58" width="282" height="58" role="img" aria-label="Visit jhanricp.me">
+  <rect x="0" y="0" width="282" height="58" rx="4" fill="#f5f0e6" />
+  <rect x="0" y="0" width="5" height="58" rx="1" fill="#161513" />
+  <text x="20" y="23" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">01 · WEB</text>
+  <text x="20" y="43" fill="#161513" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3">jhanricp.me</text>
+  <text x="262" y="36" text-anchor="end" fill="#645d53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14">↗</text>
+  <rect x="0.5" y="0.5" width="281" height="57" rx="4" fill="none" stroke="#cec5b5" stroke-width="1" />
+</svg>
